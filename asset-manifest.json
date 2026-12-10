@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/Shlok-WebDev/EduResolve/static/css/main.dc5a9661.css",
-    "main.js": "/Shlok-WebDev/EduResolve/static/js/main.99863504.js",
-    "static/js/453.10697033.chunk.js": "/Shlok-WebDev/EduResolve/static/js/453.10697033.chunk.js",
-    "index.html": "/Shlok-WebDev/EduResolve/index.html",
-    "main.dc5a9661.css.map": "/Shlok-WebDev/EduResolve/static/css/main.dc5a9661.css.map",
-    "main.99863504.js.map": "/Shlok-WebDev/EduResolve/static/js/main.99863504.js.map",
-    "453.10697033.chunk.js.map": "/Shlok-WebDev/EduResolve/static/js/453.10697033.chunk.js.map"
+    "main.css": "/EduResolve/static/css/main.dc5a9661.css",
+    "main.js": "/EduResolve/static/js/main.401563fb.js",
+    "static/js/453.10697033.chunk.js": "/EduResolve/static/js/453.10697033.chunk.js",
+    "index.html": "/EduResolve/index.html",
+    "main.dc5a9661.css.map": "/EduResolve/static/css/main.dc5a9661.css.map",
+    "main.401563fb.js.map": "/EduResolve/static/js/main.401563fb.js.map",
+    "453.10697033.chunk.js.map": "/EduResolve/static/js/453.10697033.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.dc5a9661.css",
-    "static/js/main.99863504.js"
+    "static/js/main.401563fb.js"
   ]
 }
