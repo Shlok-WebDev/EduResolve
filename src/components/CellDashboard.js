@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import { loadSubmittedComplaints, updateSubmittedComplaint } from "../utils/complaints";
 
 const navItems = [
@@ -124,7 +125,7 @@ export default function CellDashboard({ identifier }) {
 
         <div className="cell-sidebar-footer">
           <button type="button" onClick={() => showNotice("Support center opened")}>? Help & Support</button>
-          <a href="/login">↪ Sign out</a>
+          <Link to="/login">↪ Sign out</Link>
         </div>
       </aside>
 

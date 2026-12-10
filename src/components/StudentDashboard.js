@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import { loadSubmittedComplaints, saveSubmittedComplaint } from "../utils/complaints";
 
 export default function StudentDashboard({ identifier }) {
@@ -112,7 +113,7 @@ export default function StudentDashboard({ identifier }) {
 
         <div className="student-sidebar-footer">
           <button type="button"><span aria-hidden="true">?</span> Help & Support</button>
-          <a href="/login"><span aria-hidden="true">↪</span> Sign out</a>
+          <Link to="/login"><span aria-hidden="true">↪</span> Sign out</Link>
         </div>
       </aside>
 

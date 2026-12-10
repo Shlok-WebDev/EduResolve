@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import { loadSubmittedComplaints } from "../utils/complaints";
 
 const navItems = [
@@ -72,7 +73,7 @@ export default function AdministratorDashboard({ identifier }) {
         </nav>
         <div className="admin-sidebar-footer">
           <button type="button" onClick={() => handleAction("Support center opened")}>? Support Center</button>
-          <a href="/login">↪ Sign out</a>
+          <Link to="/login">↪ Sign out</Link>
         </div>
       </aside>
 

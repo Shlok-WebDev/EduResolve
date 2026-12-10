@@ -1,7 +1,8 @@
 import "./App.css";
 import React from "react";
 import {
-  BrowserRouter as Router,
+  HashRouter as Router,
+  Link,
   Navigate,
   Route,
   Routes,
@@ -34,7 +35,7 @@ function Dashboard() {
     <main className="dashboard-placeholder">
       <h1>{title}</h1>
       <p>Your EduResolve dashboard is ready for the next implementation step.</p>
-      <a href="/login">Back to login</a>
+      <Link to="/login">Back to login</Link>
     </main>
   );
 }
